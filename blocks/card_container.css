@@ -1,0 +1,58 @@
+/* Sección de publicaciones */
+
+.content {
+  width: 100%;
+  max-width: 975px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+/* Encabezado de publicaciones */
+
+.content::before {
+  content: "PUBLICACIONES";
+  display: block;
+  width: fit-content;
+  margin: 0 auto 24px;
+  padding: 18px 12px;
+  border-top: 2px solid #262626;
+  text-align: center;
+  color: #262626;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* Cuadrícula de publicaciones */
+
+.card_container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+/* Imágenes de votación */
+
+.card_vote_image_good,
+.card_vote_image_bad {
+  display: none;
+}
+
+.card_vote_image_open {
+  display: flex;
+}
+
+/* Mensaje cuando no existen publicaciones */
+
+.card_container:empty::after {
+  content: "Todavía no hay publicaciones.";
+  grid-column: 1 / -1;
+  display: block;
+  padding: 60px 20px;
+  text-align: center;
+  color: #737373;
+  font-size: 14px;
+}

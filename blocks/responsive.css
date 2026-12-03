@@ -1,0 +1,387 @@
+/* TABLETS */
+
+@media screen and (max-width: 1024px) {
+
+  header {
+    padding: 10px 20px;
+  }
+
+  .main {
+    padding: 20px 15px 0;
+  }
+
+  /* Perfil */
+
+  .top_container {
+    gap: 20px;
+    padding: 30px 15px 35px;
+  }
+
+  .top_image {
+    width: 130px;
+    height: 130px;
+  }
+
+  /* Publicaciones */
+
+  .content {
+    padding: 0 15px 30px;
+  }
+
+  .card_container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .card_votes {
+    gap: 6px;
+    padding: 10px;
+    flex-wrap: wrap;
+  }
+}
+
+
+/* CELULARES */
+
+@media screen and (max-width: 767px) {
+
+  /* Encabezado */
+
+  header {
+    min-height: 60px;
+    height: auto;
+    padding: 10px 15px;
+    gap: 10px;
+  }
+
+  .header_brand {
+    gap: 8px;
+  }
+
+  .header_logo {
+    width: 35px;
+    height: 35px;
+  }
+
+  .header_name {
+    font-size: 21px;
+  }
+
+  .header_brand svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .nav_links {
+    gap: 6px;
+  }
+
+  .nav_link {
+    font-size: 12px;
+    padding: 8px 12px;
+    min-height: 34px;
+  }
+
+  .main {
+    padding: 15px 10px 0;
+  }
+
+  /* Perfil */
+
+  .top {
+    width: 100%;
+    height: auto;
+  }
+
+  .top_container {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    align-items: center;
+    gap: 15px;
+    padding: 20px 5px 25px;
+  }
+
+  .top_image {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+  }
+
+  .top-left {
+    min-width: 0;
+    max-width: 100%;
+    align-items: flex-start;
+  }
+
+  .profile {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .profile_name {
+    font-size: 21px;
+    overflow-wrap: anywhere;
+  }
+
+  .profile_description {
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  .top-middle {
+    display: none;
+  }
+
+  .top-right {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .user_info_edit,
+  .card_info_edit {
+    width: 100%;
+    min-height: 38px;
+    padding: 10px 8px;
+    font-size: 12px;
+    white-space: normal;
+    text-align: center;
+  }
+
+  /* Publicaciones */
+
+  .content {
+    padding: 0 8px 25px;
+  }
+
+  .content::before {
+    font-size: 11px;
+    padding: 15px 10px;
+    margin-bottom: 15px;
+    letter-spacing: 1.5px;
+  }
+
+  .card_container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .card {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    border-radius: 8px;
+  }
+
+  .card_image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+
+  .card_title {
+    font-size: 13px;
+    margin: 8px 10px;
+  }
+
+  .card_description {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0 10px 12px;
+  }
+
+  /* Likes */
+
+  .card_votes {
+    gap: 5px;
+    padding: 8px;
+    flex-wrap: wrap;
+  }
+
+  .card_button {
+    width: 32px;
+    height: 32px;
+  }
+
+  .card_button img,
+  .card_button svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .card_counter {
+    font-size: 12px;
+  }
+
+  /* Botones de publicaciones */
+
+  .card_edit,
+  .card_erase {
+    min-height: 40px;
+    font-size: 12px;
+    padding: 10px 6px;
+    gap: 5px;
+  }
+
+  .card_edit svg,
+  .card_erase svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  /* Ventanas emergentes */
+
+  .popup,
+  .popup_user,
+  .popup_card {
+    padding: 15px;
+  }
+
+  .popup_container {
+    width: 100%;
+    max-width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .popup_content {
+    padding: 20px;
+  }
+
+  .popup_image {
+    max-width: 100%;
+    max-height: 65vh;
+    object-fit: contain;
+  }
+
+  /* Formularios */
+
+  .form {
+    padding: 0;
+  }
+
+  .form__input {
+    font-size: 16px;
+  }
+
+  /* Pie de página */
+
+  footer {
+    margin-top: 25px;
+    padding: 20px 10px;
+  }
+
+  .footer_access {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .footer_copy h2,
+  .footer_access h4 {
+    font-size: 11px;
+  }
+}
+
+
+/* CELULARES PEQUEÑOS */
+
+@media screen and (max-width: 400px) {
+
+  header {
+    padding: 10px;
+    gap: 6px;
+  }
+
+  .header_name {
+    font-size: 18px;
+  }
+
+  .header_logo {
+    width: 30px;
+    height: 30px;
+  }
+
+  .header_brand {
+    gap: 6px;
+  }
+
+  .nav_link {
+    font-size: 11px;
+    padding: 8px 10px;
+  }
+
+  .top_image {
+    width: 70px;
+    height: 70px;
+  }
+
+  .top_container {
+    grid-template-columns: 75px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .profile_name {
+    font-size: 18px;
+  }
+
+  .profile_description {
+    font-size: 12px;
+  }
+
+  .user_info_edit,
+  .card_info_edit {
+    font-size: 11px;
+  }
+
+  /* Una columna para mejorar la lectura */
+
+  .card_container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .card_title {
+    font-size: 15px;
+    margin: 8px 12px;
+  }
+
+  .card_description {
+    font-size: 13px;
+    margin: 0 12px 15px;
+  }
+
+  .card_votes {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .card_button {
+    width: 36px;
+    height: 36px;
+  }
+
+  .card_edit,
+  .card_erase {
+    font-size: 13px;
+    padding: 12px;
+  }
+}
+
+
+/* PREFERENCIAS DE ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

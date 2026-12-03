@@ -1,0 +1,63 @@
+/* Encabezado principal */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  width: 100%;
+  min-height: 65px;
+  padding: 10px 24px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #dbdbdb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+/* Identidad de Dog Lovers */
+
+.header_brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+/* Logotipo */
+
+.header_logo {
+  display: block;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  object-fit: contain;
+  border-radius: 10px;
+  background-color: transparent;
+  transition: transform 0.2s ease;
+}
+
+.header_logo:hover {
+  transform: scale(1.05);
+}
+
+/* Nombre de la página */
+
+.header_name {
+  margin: 0;
+  color: #262626;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  line-height: 1.2;
+}
+
+/* Iconos del encabezado */
+
+.header_brand svg {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  color: #262626;
+}

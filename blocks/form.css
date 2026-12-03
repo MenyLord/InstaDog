@@ -1,0 +1,111 @@
+/* Contenedor del formulario */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  background-color: transparent;
+  color: #262626;
+}
+
+/* Etiquetas */
+
+.form label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #262626;
+}
+
+/* Campos de texto */
+
+.form__input {
+  width: 100%;
+  min-height: 42px;
+  padding: 12px;
+  background-color: #fafafa;
+  color: #262626;
+  border: 1px solid #dbdbdb;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form__input:focus {
+  border-color: #a8a8a8;
+}
+
+.form__input::placeholder {
+  color: #8e8e8e;
+}
+
+/* Campos con errores de validación */
+
+.form__input_error {
+  border: 1px solid #ed4956;
+  background-color: #fff8f8;
+}
+
+.form__input_error:focus {
+  border-color: #ed4956;
+}
+
+/* Mensajes de error */
+
+.form__error {
+  display: none;
+  color: #ed4956;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-top: -7px;
+  overflow-wrap: anywhere;
+}
+
+/* Mostrar mensaje de error */
+
+.form__error_visible {
+  display: block;
+}
+
+/* Botón guardar */
+
+.form_button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: #0095f6;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.form_button:not(:disabled):hover {
+  background-color: #1877f2;
+}
+
+.form_button:not(:disabled):active {
+  background-color: #0064c8;
+}
+
+/* Botón deshabilitado */
+
+.form_button:disabled,
+.form_button_disabled {
+  background-color: #b2dffc;
+  color: #ffffff;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+/* Accesibilidad del botón */
+
+.form_button:focus-visible {
+  outline: 2px solid #0095f6;
+  outline-offset: 3px;
+}

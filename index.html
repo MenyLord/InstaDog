@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dog Lovers, un espacio para compartir fotografías de perritos."
+    />
+
+    <title>Dog Lovers</title>
+
+    <link rel="stylesheet" href="./pages/index.css" />
+  </head>
+
+  <body>
+
+    <!-- Encabezado -->
+
+    <header>
+
+      <div class="header_brand">
+
+        <!-- Logo de huellita -->
+
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          width="32"
+          height="32"
+          fill="currentColor"
+          aria-hidden="true"
+        >
+          <ellipse cx="5" cy="9" rx="2.5" ry="3.2" />
+          <ellipse cx="10" cy="5" rx="2.5" ry="3.2" />
+          <ellipse cx="15" cy="5" rx="2.5" ry="3.2" />
+          <ellipse cx="20" cy="9" rx="2.5" ry="3.2" />
+
+          <path
+            d="M12 11c-3 0-8 5-8 8 0 2 2 3 4 2 2-1 6-1 8 0 2 1 4 0 4-2 0-3-5-8-8-8z"
+          />
+        </svg>
+
+        <h1 class="header_name">Dog Lovers</h1>
+
+      </div>
+
+      <nav class="nav">
+        <ul class="nav_links">
+          <li class="nav_link">Iniciar sesión</li>
+        </ul>
+      </nav>
+
+    </header>
+
+    <!-- Perfil -->
+
+    <main class="main">
+
+      <section class="top">
+
+        <div class="top_container">
+
+          <!-- Fotografía de perfil -->
+
+          <div>
+            <img
+              src="./images/perro1.jpg"
+              alt="Fotografía de perfil de Dog Lovers"
+              class="top_image"
+            />
+          </div>
+
+          <!-- Información del perfil -->
+
+          <div class="top-left profile">
+
+            <h2 class="profile_name">Dog Lovers</h2>
+
+            <h3 class="profile_description">
+              Un espacio para compartir fotos de perritos
+            </h3>
+
+          </div>
+
+          <!-- Botón editar perfil -->
+
+          <div class="top-left">
+
+            <button class="user_info_edit" type="button">
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 20h9"/>
+                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L9 17l-4 1 1-4z"/>
+              </svg>
+
+              Editar perfil
+
+            </button>
+
+          </div>
+
+          <div class="top-middle"></div>
+
+          <!-- Botón nueva publicación -->
+
+          <div class="top-right top_button">
+
+            <button class="card_info_edit" type="button">
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 5v14"/>
+                <path d="M5 12h14"/>
+              </svg>
+
+              Nueva publicación
+
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- Editar perfil -->
+
+        <div class="popup_user" id="popup_user">
+
+          <div class="popup_container">
+
+            <div class="popup_tittle">
+              Editar perfil
+            </div>
+
+            <button
+              class="popup_close"
+              type="button"
+              aria-label="Cerrar ventana"
+            >
+              ×
+            </button>
+
+            <div class="popup_content">
+
+              <form
+                action=""
+                class="form"
+                id="form-player"
+                novalidate
+              >
+
+                <label for="name">
+                  Nombre de usuario
+                </label>
+
+                <input
+                  type="text"
+                  class="form_name form__input"
+                  name="name"
+                  id="name"
+                  placeholder="Nombre de usuario"
+                  required
+                  minlength="2"
+                  maxlength="40"
+                  aria-describedby="name-error"
+                />
+
+                <span
+                  class="form__error"
+                  id="name-error"
+                  aria-live="polite"
+                ></span>
+
+                <label for="description">
+                  Biografía
+                </label>
+
+                <input
+                  type="text"
+                  class="form_description form__input"
+                  name="description"
+                  id="description"
+                  placeholder="Escribe tu biografía"
+                  required
+                  minlength="5"
+                  maxlength="150"
+                  aria-describedby="description-error"
+                />
+
+                <span
+                  class="form__error"
+                  id="description-error"
+                  aria-live="polite"
+                ></span>
+
+                <button
+                  class="form_button"
+                  id="form_button-user"
+                  type="submit"
+                >
+                  Guardar cambios
+                </button>
+
+              </form>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Visualizar publicación -->
+
+        <div class="popup" id="popup_image">
+
+          <div class="popup_container">
+
+            <div class="popup_tittle">
+              Publicación
+            </div>
+
+            <button
+              class="popup_close"
+              type="button"
+              aria-label="Cerrar ventana"
+            >
+              ×
+            </button>
+
+            <div class="popup_content">
+
+              <img
+                alt=""
+                class="popup_image"
+              />
+
+              <h2 class="popup_subtitle"></h2>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Crear publicación -->
+
+        <div class="popup_card" id="popup_card">
+
+          <div class="popup_container">
+
+            <div class="popup_tittle">
+              Crear nueva publicación
+            </div>
+
+            <button
+              class="popup_close"
+              type="button"
+              aria-label="Cerrar ventana"
+            >
+              ×
+            </button>
+
+            <div class="popup_content">
+
+              <form
+                action=""
+                class="form"
+                id="form-card"
+                novalidate
+              >
+
+                <label for="card-name">
+                  Título de la publicación
+                </label>
+
+                <input
+                  type="text"
+                  class="form_name form__input"
+                  name="title"
+                  id="card-name"
+                  placeholder="Escribe un título"
+                  required
+                  minlength="3"
+                  maxlength="60"
+                  aria-describedby="card-name-error"
+                />
+
+                <span
+                  class="form__error"
+                  id="card-name-error"
+                  aria-live="polite"
+                ></span>
+
+                <label for="imagen">
+                  Imagen
+                </label>
+
+                <input
+                  type="text"
+                  class="form_imagen form__input"
+                  name="link"
+                  id="imagen"
+                  placeholder="URL o ruta de la imagen"
+                  required
+                  aria-describedby="imagen-error"
+                />
+
+                <span
+                  class="form__error"
+                  id="imagen-error"
+                  aria-live="polite"
+                ></span>
+
+                <label for="card-description">
+                  Descripción
+                </label>
+
+                <input
+                  type="text"
+                  class="form_description form__input"
+                  name="description"
+                  id="card-description"
+                  placeholder="Escribe una descripción..."
+                  required
+                  minlength="5"
+                  maxlength="250"
+                  aria-describedby="card-description-error"
+                />
+
+                <span
+                  class="form__error"
+                  id="card-description-error"
+                  aria-live="polite"
+                ></span>
+
+                <button
+                  class="form_button"
+                  id="form_button-card"
+                  type="submit"
+                >
+                  Compartir
+                </button>
+
+              </form>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Editar publicación -->
+
+        <div class="popup_card" id="popup_edit_card">
+
+          <div class="popup_container">
+
+            <div class="popup_tittle">
+              Editar publicación
+            </div>
+
+            <button
+              class="popup_close"
+              type="button"
+              aria-label="Cerrar ventana"
+            >
+              ×
+            </button>
+
+            <div class="popup_content">
+
+              <form
+                action=""
+                class="form"
+                id="form-edit-card"
+                novalidate
+              >
+
+                <label for="edit-card-name">
+                  Título de la publicación
+                </label>
+
+                <input
+                  type="text"
+                  class="form_name form__input"
+                  name="title"
+                  id="edit-card-name"
+                  placeholder="Escribe un título"
+                  required
+                  minlength="3"
+                  maxlength="60"
+                  aria-describedby="edit-card-name-error"
+                />
+
+                <span
+                  class="form__error"
+                  id="edit-card-name-error"
+                  aria-live="polite"
+                ></span>
+
+                <label for="edit-imagen">
+                  Imagen
+                </label>
+
+                <input
+                  type="text"
+                  class="form_imagen form__input"
+                  name="link"
+                  id="edit-imagen"
+                  placeholder="URL o ruta de la imagen"
+                  required
+                  aria-describedby="edit-imagen-error"
+                />
+
+                <span
+                  class="form__error"
+                  id="edit-imagen-error"
+                  aria-live="polite"
+                ></span>
+
+                <label for="edit-card-description">
+                  Descripción
+                </label>
+
+                <input
+                  type="text"
+                  class="form_description form__input"
+                  name="description"
+                  id="edit-card-description"
+                  placeholder="Escribe una descripción..."
+                  required
+                  minlength="5"
+                  maxlength="250"
+                  aria-describedby="edit-card-description-error"
+                />
+
+                <span
+                  class="form__error"
+                  id="edit-card-description-error"
+                  aria-live="polite"
+                ></span>
+
+                <button
+                  class="form_button"
+                  id="form_button-edit-card"
+                  type="submit"
+                >
+                  Guardar cambios
+                </button>
+
+              </form>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Publicaciones -->
+
+    <section class="content" aria-label="Publicaciones">
+
+      <div class="card_container"></div>
+
+    </section>
+
+    <!-- Plantilla de publicaciones -->
+
+    <template id="card_template">
+
+      <div class="card">
+
+        <h2 class="card_title">
+          Nueva publicación
+        </h2>
+
+        <div class="card_img_button">
+
+          <img
+            alt=""
+            class="card_image"
+          />
+
+          <div class="card_votes">
+
+            <img
+              class="card_vote_image_good"
+              alt=""
+            />
+
+            <!-- Contador de likes -->
+
+            <h3 class="card_counter">0</h3>
+
+            <!-- Botón me gusta -->
+
+            <button
+              class="card_button"
+              type="button"
+              aria-label="Me gusta"
+              title="Me gusta"
+            >
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+
+            </button>
+
+            <!-- Botón disminuir voto -->
+
+            <button
+              class="card_button downvote"
+              type="button"
+              aria-label="Disminuir voto"
+              title="Disminuir voto"
+            >
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M8 12h8"/>
+              </svg>
+
+            </button>
+
+            <img
+              class="card_vote_image_bad"
+              alt=""
+            />
+
+          </div>
+
+        </div>
+
+        <!-- Descripción -->
+
+        <p class="card_description"></p>
+
+        <!-- Editar publicación -->
+
+        <button
+          class="card_edit"
+          type="button"
+          title="Editar publicación"
+        >
+
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 20h9"/>
+            <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L9 17l-4 1 1-4z"/>
+          </svg>
+
+          Editar publicación
+
+        </button>
+
+        <!-- Eliminar publicación -->
+
+        <button
+          class="card_erase"
+          type="button"
+          title="Eliminar publicación"
+        >
+
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M3 6h18"/>
+            <path d="M19 6v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6"/>
+            <path d="M8 6V3h8v3"/>
+            <path d="M10 11v6"/>
+            <path d="M14 11v6"/>
+          </svg>
+
+          Eliminar publicación
+
+        </button>
+
+      </div>
+
+    </template>
+
+    <!-- Pie de página -->
+
+    <footer>
+
+      <div class="footer_container">
+
+        <div class="footer_copy">
+
+          <h2>
+            © 2026 Dog Lovers · Proyecto académico
+          </h2>
+
+        </div>
+
+        <ul class="footer_access">
+
+          <li><h4>Información</h4></li>
+
+          <li><h4>Accesibilidad</h4></li>
+
+          <li><h4>Ayuda</h4></li>
+
+          <li><h4>Términos y condiciones</h4></li>
+
+          <li><h4>Privacidad</h4></li>
+
+        </ul>
+
+      </div>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script type="module" src="./scripts/script.js"></script>
+
+  </body>
+</html>
